@@ -5,8 +5,9 @@
 
 Academic project title: *Multi-Agent Debate System for Decision Support*.
 
-> **Live app:** *(added after Streamlit Community Cloud deployment)*  
-> **Repository:** https://github.com/UjjwalThakur1825/multi-agent-debate-system
+> **Repository:** https://github.com/UjjwalThakur1825/multi-agent-debate-system  
+> **Live app:** Deploy at [share.streamlit.io](https://share.streamlit.io/) using subdomain `delibera-ai`  
+> (expected URL after deploy: https://delibera-ai.streamlit.app)
 
 ## Features
 - Premium dark UI with Pro / Con / Judge visual identities
